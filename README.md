@@ -120,3 +120,6 @@ http://localhost/toefl-online
 - Folder `assets/audio/` harus **writable** (chmod 755) agar upload audio bisa berjalan
 - Password di database.sql sudah di-hash menggunakan `password_hash()` PHP
 - Untuk production: ganti `APP_URL` dan aktifkan HTTPS
+
+
+.
